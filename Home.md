@@ -13,6 +13,6 @@ Fonts: `font-family: 'Open Sans', verdana, sans-serif;`
 
 Colors:
  - ![#8e632a](https://placehold.co/15x15/8e632a/8e632a.png) `#8e632a`
- - ![#5b3e91](https://placehold.co/15x15/5b3e92/5b3e91.png) `#5b3e91
+ - ![#5b3e91](https://placehold.co/15x15/5b3e92/5b3e91.png) `#5b3e91`
 
 Use the [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) to ensure contrast is sufficient.
