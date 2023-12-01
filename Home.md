@@ -5,7 +5,7 @@ Webviews is home to reusable resources ([.xsl](https://github.com/uwlib-cams/web
 ## Accessibility
 
 University of Washington has created an [IT Accessibility Checklist](https://www.washington.edu/accesstech/checklist/) based on [W3C's Web Content Accessibility Guidelines](https://www.w3.org/TR/WCAG21/).
-There is also [a list of tools and resources](https://www.washington.edu/accesstech/websites/tools/) that can check and validate the accessibility of a web page.
+There is also [a list of tools and resources](https://www.washington.edu/accesstech/websites/tools/) that can check and validate the accessibility of a web page. The Northwest Higher Education Accessibility Technology Group (NWHeat) also provides a [Knowledge Base](https://www.nwheat.org/knowledge-base/) with accessibility policies, training, best practices, and tools.
 
 ## CSS style guidelines
 
